@@ -1,0 +1,1 @@
+This is a basic page explaining home the component works
